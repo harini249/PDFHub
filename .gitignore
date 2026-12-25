@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+backend/.venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.*
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Generated / temporary files
+*.pdf
+*.zip
+*.docx
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

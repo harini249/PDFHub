@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pypdf
+pymupdf
+pillow
+pdf2docx
+python-docx
+openpyxl
+reportlab
+python-multipart
